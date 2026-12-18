@@ -1,10 +1,10 @@
 {
   "app": "unir-pdf",
-  "latest_version": "1.1.1",
-  "notas": "Configuracion con tema claro, oscuro o segun Windows. Privacidad: PDF sin metadatos y opcion de proteger con contrasena (AES-256). Menu Ayuda con guia rapida, atajos, aviso de privacidad y contacto de soporte. Recuerda tus opciones y carpetas.",
-  "asset_url": "https://github.com/omarp4304-cyber/unir-pdf-updates/releases/download/v1.1.1/unir-pdf-1.1.1.zip",
-  "sha256": "ef559b355a9540efdefbf720cb436a50773d2e2d04992bbf13f8f41666946583",
-  "size_bytes": 54743,
+  "latest_version": "1.1.2",
+  "notas": "Se corrigio el correo de contacto y soporte.",
+  "asset_url": "https://github.com/omarp4304-cyber/unir-pdf-updates/releases/download/v1.1.2/unir-pdf-1.1.2.zip",
+  "sha256": "14d0d26c1a71c66aa0aaa3100f6a2c91c811cb1cc50573acb8b0a3fcbdc362b2",
+  "size_bytes": 54736,
   "requiere_reinstalar": false,
-  "publicado": "2026-12-18T20:16:57Z"
+  "publicado": "2026-12-18T20:25:44Z"
 }
