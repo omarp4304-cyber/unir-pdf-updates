@@ -1,0 +1,10 @@
+{
+  "app": "unir-pdf",
+  "latest_version": "1.1.0",
+  "notas": "Actualizaciones automaticas desde la app (menu Ayuda). Efecto escaneado con 150, 200 o 300 dpi. La tecla Supr quita el documento elegido en la lista.",
+  "asset_url": "https://github.com/omarp4304-cyber/unir-pdf-updates/releases/download/v1.1.0/unir-pdf-1.1.0.zip",
+  "sha256": "1b59cf413647825be3ac76bcc7444c240fa28ff11ae4aeefcb65b58d5a3893fe",
+  "size_bytes": 42745,
+  "requiere_reinstalar": false,
+  "publicado": "2026-12-18T19:39:29Z"
+}
