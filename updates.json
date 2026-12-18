@@ -1,10 +1,10 @@
 {
   "app": "unir-pdf",
-  "latest_version": "1.1.2",
-  "notas": "Se corrigio el correo de contacto y soporte.",
-  "asset_url": "https://github.com/omarp4304-cyber/unir-pdf-updates/releases/download/v1.1.2/unir-pdf-1.1.2.zip",
-  "sha256": "14d0d26c1a71c66aa0aaa3100f6a2c91c811cb1cc50573acb8b0a3fcbdc362b2",
-  "size_bytes": 54736,
+  "latest_version": "1.1.3",
+  "notas": "Las actualizaciones nuevas se detectan al instante, sin esperar unos minutos tras publicarse.",
+  "asset_url": "https://github.com/omarp4304-cyber/unir-pdf-updates/releases/download/v1.1.3/unir-pdf-1.1.3.zip",
+  "sha256": "a1fe7c6433a6b36d975a452926bf04b06437a0dca8264d30bf360bd21bbca260",
+  "size_bytes": 55105,
   "requiere_reinstalar": false,
-  "publicado": "2026-12-18T20:25:44Z"
+  "publicado": "2026-12-18T20:27:51Z"
 }
