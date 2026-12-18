@@ -1,10 +1,10 @@
 {
   "app": "unir-pdf",
-  "latest_version": "1.1.0",
-  "notas": "Actualizaciones automaticas desde la app (menu Ayuda). Efecto escaneado con 150, 200 o 300 dpi. La tecla Supr quita el documento elegido en la lista.",
-  "asset_url": "https://github.com/omarp4304-cyber/unir-pdf-updates/releases/download/v1.1.0/unir-pdf-1.1.0.zip",
-  "sha256": "1b59cf413647825be3ac76bcc7444c240fa28ff11ae4aeefcb65b58d5a3893fe",
-  "size_bytes": 42745,
+  "latest_version": "1.1.1",
+  "notas": "Configuracion con tema claro, oscuro o segun Windows. Privacidad: PDF sin metadatos y opcion de proteger con contrasena (AES-256). Menu Ayuda con guia rapida, atajos, aviso de privacidad y contacto de soporte. Recuerda tus opciones y carpetas.",
+  "asset_url": "https://github.com/omarp4304-cyber/unir-pdf-updates/releases/download/v1.1.1/unir-pdf-1.1.1.zip",
+  "sha256": "ef559b355a9540efdefbf720cb436a50773d2e2d04992bbf13f8f41666946583",
+  "size_bytes": 54743,
   "requiere_reinstalar": false,
-  "publicado": "2026-12-18T19:39:29Z"
+  "publicado": "2026-12-18T20:16:57Z"
 }
