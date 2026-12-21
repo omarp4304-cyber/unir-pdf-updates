@@ -1,10 +1,10 @@
 {
   "app": "unir-pdf",
-  "latest_version": "1.1.7",
-  "notas": "Nueva opcion 'Para VUCEM': deja el PDF en escala de grises, a 300 dpi exactos y de maximo 3 MB, sin contrasena, formularios ni JavaScript. Si pasa de 3 MB se divide en partes para subirlas todas. Arreglo: un PDF reducido con 'Reducir el tamano' podia ser rechazado por VUCEM porque quedaba a menos de 300 dpi y en color.",
-  "asset_url": "https://github.com/omarp4304-cyber/unir-pdf-updates/releases/download/v1.1.7/unir-pdf-1.1.7.zip",
-  "sha256": "a3f1024e414dd01b2faeb42adda8778efc22e0b9d71af90cb66c041308296644",
-  "size_bytes": 73245,
+  "latest_version": "1.1.8",
+  "notas": "Nueva opcion 'Mismo tamano de hoja' (Automatico, Carta, A4 u Oficio): todas las paginas quedan del mismo tamano sin deformarse. Para VUCEM ahora eliges la salida: un solo PDF (comprimido lo necesario para caber en 3 MB, siempre a 300 dpi), partes de 3 MB o un PDF por documento. Las hojas gigantes se ajustan solas a hoja estandar en modo VUCEM.",
+  "asset_url": "https://github.com/omarp4304-cyber/unir-pdf-updates/releases/download/v1.1.8/unir-pdf-1.1.8.zip",
+  "sha256": "b4ace3227411f440388ba11a87a3a73ec65cc3513f1a4466e5540b9aca0702b8",
+  "size_bytes": 77071,
   "requiere_reinstalar": false,
-  "publicado": "2026-12-21T19:46:29Z"
+  "publicado": "2026-12-21T20:12:48Z"
 }
