@@ -1,10 +1,10 @@
 {
   "app": "unir-pdf",
-  "latest_version": "1.1.5",
-  "notas": "Quitar documentos mas facil: elige varios con Ctrl o Shift, o usa 'Elegir cuales quitar' con casillas. Crear el PDF es mucho mas rapido: el efecto escaneado usa todos los nucleos (3 a 4 veces mas rapido) y unir PDF grandes tarda hasta 8 veces menos. Ajusta el trabajo a la RAM libre para PCs de 4 GB.",
-  "asset_url": "https://github.com/omarp4304-cyber/unir-pdf-updates/releases/download/v1.1.5/unir-pdf-1.1.5.zip",
-  "sha256": "9ec6557d75587f8e3030634e35afeb9ae42ca3626fb7f70e75fff03fcdde0eb8",
-  "size_bytes": 61231,
+  "latest_version": "1.1.6",
+  "notas": "Nueva opcion 'Reducir el tamano del PDF a maximo': escribe cuantos MB o KB necesitas (por ejemplo 2.8 MB o 500 KB) y la app lo reduce hasta ese tamano. Primero sin perder calidad; solo si no alcanza se recomprimen las imagenes con la mejor calidad que quepa. Avisa si no se puede llegar o si hubo que bajar mucho la calidad.",
+  "asset_url": "https://github.com/omarp4304-cyber/unir-pdf-updates/releases/download/v1.1.6/unir-pdf-1.1.6.zip",
+  "sha256": "dafa90e790dfd4a036d8c0271cba732803233763a2a347e7db3a0a4411c7d538",
+  "size_bytes": 68437,
   "requiere_reinstalar": false,
-  "publicado": "2026-12-21T18:52:20Z"
+  "publicado": "2026-12-21T19:26:50Z"
 }
